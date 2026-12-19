@@ -1,6 +1,6 @@
 # Al-Trashal AI
 
-A small, black, minimal AI chat page for a Linux VPS.
+A simple small AI that scrapes AI providers.
 It sends messages to Obscurify.ai guest chat and to Falcon Chat anonymous mode, and streams the reply back as typing text.
 Visitors need no account. Use the model name in the top-left corner to pick a model.
 
